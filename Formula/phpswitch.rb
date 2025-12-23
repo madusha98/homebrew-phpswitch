@@ -2,10 +2,10 @@
 class Phpswitch < Formula
   desc "Simple PHP version switcher for macOS"
   homepage "https://github.com/madusha98/phpswitch"
-  url "https://github.com/madusha98/phpswitch/archive/v1.0.0.tar.gz"
-  sha256 "7b38c4ae043ae5f53d6ca6544f62c8c17166f380541de4f7645cbe91c88a99e0"
+  url "https://github.com/madusha98/phpswitch/archive/v1.1.0.tar.gz"
+  sha256 "cd6b074573cf95a53b9abe118399b6dbc5c26fb118038b708cccdb52f46f76b3"
   license "MIT"
-  version "1.0.0"
+  version "1.1.0"
 
   def install
     # Install the main script
